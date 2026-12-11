@@ -1,0 +1,20 @@
+{
+  "name": "cdk_aurora_globaldatabase",
+  "package": "cdk-aurora-globaldatabase",
+  "version": "1.0.0",
+  "title": "مكتبة cdk_aurora_globaldatabase للغة APL",
+  "description": "مكتبة cdk_aurora_globaldatabase للغة APL. كلمات عربية للغة APL تلف حزمة cdk_aurora_globaldatabase.",
+  "entry": "cdk_aurora_globaldatabase_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cdk-aurora-globaldatabase"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cdk_aurora_globaldatabase"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cdk_aurora_globaldatabase"
+}
